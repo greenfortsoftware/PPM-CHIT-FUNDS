@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { supabase } from "../supabase";
 
 const SERVICES = ["Chit Fund","ULIP","Term","Annuity","Child Plan","Whole Life","Money Back","Endowment"];
 
@@ -65,18 +64,14 @@ export default function ReviewForm({ onClose, onReviewAdded }) {
     if (Object.keys(errs).length) { setErrors(errs); return; }
     setSending(true);
     try {
-      const { data, error } = await supabase
-        .from("reviews")
-        .insert({
-          name: form.name,
-          review_date: new Date().toISOString().slice(0, 10),
-          rating,
-          tag: form.service,
-          text: form.message,
-        })
-        .select()
-        .single();
-      if (error) throw error;
+      const { createReview } = await import("../firebase");
+      const data = await createReview({
+        name: form.name.trim(),
+        review_date: new Date().toISOString().slice(0, 10),
+        rating,
+        tag: form.service,
+        text: form.message.trim(),
+      });
 
       fetch("https://api.web3forms.com/submit", {
         method: "POST",
