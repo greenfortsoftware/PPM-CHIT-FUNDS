@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { supabase } from "../supabase";
 import ReviewForm from "./ReviewForm";
 
 const AVATAR_STYLES = {
@@ -23,7 +22,7 @@ const TAG_STYLES = {
 const DEFAULT_TAG = "bg-slate-100 text-slate-600";
 
 // Set the exact review IDs you want pinned as the first 3 cards, in order.
-// Get these from your Supabase "reviews" table (the `id` column).
+// Get these from the Firestore `reviews` collection document IDs.
 const FEATURED_IDS = [
   "REPLACE_WITH_REVIEW_ID_1",
   "REPLACE_WITH_REVIEW_ID_2",
@@ -48,7 +47,7 @@ function formatDate(dateStr) {
   return new Date(dateStr).toLocaleDateString("en-US", { month: "long", year: "numeric" });
 }
 
-function ReviewCard({ id, name, review_date, rating, tag, text }) {
+function ReviewCard({ name, review_date, rating, tag, text }) {
   const [expanded, setExpanded] = useState(false);
   const style = AVATAR_STYLES[tag] ?? DEFAULT_STYLE;
   const tagStyle = TAG_STYLES[tag] ?? DEFAULT_TAG;
@@ -90,7 +89,6 @@ function ReviewCard({ id, name, review_date, rating, tag, text }) {
   );
 }
 
-const PAGE_SIZE = 4;
 const FOUNDED_YEAR = 1997;
 
 export default function Reviews() {
@@ -102,22 +100,20 @@ export default function Reviews() {
 
   useEffect(() => {
     async function fetchReviews() {
-      const { data, error } = await supabase
-        .from("reviews")
-        .select("id, name, review_date, rating, tag, text")
-        .order("review_date", { ascending: false });
-
-      if (error) {
-        setError(error.message);
-      } else {
+      try {
+        const { fetchReviews: loadReviews } = await import("../firebase");
+        const data = await loadReviews();
         setReviews(data);
         const count = data.length;
         const avg = count
           ? (data.reduce((s, r) => s + r.rating, 0) / count).toFixed(1)
           : 0;
         setStats({ avg, count });
+      } catch (error) {
+        setError(error.message);
+      } finally {
+        setLoading(false);
       }
-      setLoading(false);
     }
     fetchReviews();
   }, []);

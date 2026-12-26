@@ -1,0 +1,133 @@
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - generic [ref=e5]: +91 94437 35490
+    - link "shengaippmchits@gmail.com" [ref=e14] [cursor=pointer]:
+      - /url: mailto:shengaippmchits@gmail.com
+  - banner [ref=e15]:
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - link "Company Logo":
+          - /url: /
+          - img "Company Logo"
+        - generic [ref=e19]:
+          - heading "Shengai PPM Chit Funds Pvt Ltd" [level=1] [ref=e20]
+          - paragraph [ref=e21]: A Tradition of Trust, A Future of Growth
+      - navigation [ref=e22]:
+        - list [ref=e23]:
+          - listitem [ref=e24]:
+            - link "Home" [ref=e25] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e27]:
+            - link "About Us" [ref=e28] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e29]:
+            - link "Policies" [ref=e30] [cursor=pointer]:
+              - /url: /policies
+          - listitem [ref=e31]:
+            - link "Services" [ref=e32] [cursor=pointer]:
+              - /url: /services
+          - listitem [ref=e33]:
+            - link "Gallery" [ref=e34] [cursor=pointer]:
+              - /url: /gallery
+          - listitem [ref=e35]:
+            - link "Contact Us" [ref=e36] [cursor=pointer]:
+              - /url: /contact
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - img "Banner 1"
+          - generic:
+            - img "Banner 2"
+        - generic [ref=e37]:
+          - generic [ref=e38] [cursor=pointer]
+          - generic [ref=e39] [cursor=pointer]
+  - generic [ref=e40]:
+    - generic [ref=e41]:
+      - heading "Chit Plans" [level=2] [ref=e45]
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - button [ref=e49] [cursor=pointer]:
+            - generic [ref=e53]:
+              - paragraph [ref=e54]: Daily Collection
+              - paragraph [ref=e55]: Save daily in small amounts and build a big fund. Ideal for short-term needs.
+          - paragraph [ref=e59]: Daily chit funds are perfect for small business owners and daily wage earners who can contribute small amounts every day. The prize amount is distributed monthly through a transparent auction process.
+        - generic [ref=e60]:
+          - button [ref=e61] [cursor=pointer]:
+            - generic [ref=e68]:
+              - paragraph [ref=e69]: Weekly Collection
+              - paragraph [ref=e70]: Save weekly and enjoy attractive returns on a regular basis.
+          - paragraph [ref=e74]: Weekly chits offer a balanced saving frequency suitable for salaried individuals and traders. Contributions are made every week and the prize is distributed on a weekly auction basis.
+        - generic [ref=e75]:
+          - button [ref=e76] [cursor=pointer]:
+            - generic [ref=e80]:
+              - paragraph [ref=e81]: Monthly Collection
+              - paragraph [ref=e82]: A popular saving plan with higher returns and flexible options.
+          - paragraph [ref=e86]: Monthly chit funds are the most popular option. They suit salaried employees and professionals who prefer monthly financial planning. Prize distribution happens every month through a fair bidding system.
+    - generic [ref=e88]:
+      - generic [ref=e89]:
+        - generic [ref=e90]:
+          - heading "Our Policy Plans" [level=2] [ref=e92]
+          - link "More Details" [ref=e94] [cursor=pointer]:
+            - /url: /policies
+        - generic [ref=e97]:
+          - generic [ref=e103]:
+            - paragraph [ref=e104]: ULIP
+            - paragraph [ref=e105]: Pure term plan offering high life coverage at affordable premiums. Available online only.
+          - generic [ref=e110]:
+            - paragraph [ref=e111]: Annuity
+            - paragraph [ref=e112]: Participating non-linked endowment plan providing savings and life protection. Annual bonuses.
+          - generic [ref=e117]:
+            - paragraph [ref=e118]: Term
+            - paragraph [ref=e119]: Periodic money-back payouts to fund education and milestones for children.
+          - generic [ref=e125]:
+            - paragraph [ref=e126]: Child
+            - paragraph [ref=e127]: Survival benefits at ages 18, 20, 22 years, with maturity at 25 for education support.
+        - button "View More" [ref=e128] [cursor=pointer]
+      - generic [ref=e131]:
+        - generic [ref=e133]:
+          - heading "Enquiry" [level=2] [ref=e134]
+          - paragraph [ref=e135]: We will get back to you soon!
+        - generic [ref=e161]:
+          - generic [ref=e162]:
+            - generic [ref=e163]:
+              - generic [ref=e164]: Your Name
+              - textbox "Your Name" [ref=e165]
+            - generic [ref=e166]:
+              - generic [ref=e167]: Mobile Number
+              - textbox "Mobile Number" [ref=e168]
+            - generic [ref=e169]:
+              - generic [ref=e170]: Email Address
+              - textbox "Email Address" [ref=e171]
+            - generic [ref=e172]:
+              - generic [ref=e173]: Type of Enquiry
+              - textbox "Type of Enquiry" [ref=e174]
+          - generic [ref=e175]:
+            - generic [ref=e176]: Your Message
+            - textbox "Your Message" [ref=e177]
+          - button "Submit Enquiry" [ref=e178] [cursor=pointer]
+      - paragraph [ref=e179]: Loading reviews...
+  - generic [ref=e182]:
+    - generic [ref=e183]:
+      - heading "Call Us" [level=3] [ref=e184]
+      - generic [ref=e189]:
+        - paragraph [ref=e190]: +91 94437 35490
+        - paragraph [ref=e191]: +91 97888 62013
+        - paragraph [ref=e192]: +91 94438 62790
+      - paragraph [ref=e193]: Mon–Sat (9AM – 7PM)
+    - generic [ref=e194]:
+      - heading "WhatsApp" [level=3] [ref=e195]
+      - paragraph [ref=e201]: +91 94437 35490
+      - paragraph [ref=e202]: Chat with us
+    - generic [ref=e203]:
+      - heading "Email Us" [level=3] [ref=e204]
+      - paragraph [ref=e211]: shengaippmchits@gmail.com
+      - paragraph [ref=e212]: Reply within 24 hrs
+    - generic [ref=e213]:
+      - heading "Office Address" [level=3] [ref=e214]
+      - generic [ref=e220]:
+        - paragraph [ref=e221]: 57/2, Vaniyar Street(Upstairs)
+        - paragraph [ref=e222]: Gandhi Road, Sengottai - 627809
+        - paragraph [ref=e223]: Tenkasi (dt) -Tamilnadu
+  - paragraph [ref=e225]: © 2026 Shengai PPM Chit Funds Pvt Ltd. All Rights Reserved.

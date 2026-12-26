@@ -2,7 +2,6 @@ import { useState, useRef } from "react";
 import emailjs from "@emailjs/browser";
 import ChitPlans from "./ChitPlans";
 import Reviews from "./Reviews";
-import { supabase } from "../supabase";
 import {
   TrendingUp,
   Landmark,
@@ -321,17 +320,9 @@ export default function PolicyPlansEnquiry() {
     setSendError("");
     setSending(true);
 
-    const generateEnquiryId = async () => {
-      const now = new Date();
-      const month = now.toLocaleString("en-US", { month: "short" }).toUpperCase();
-      const year = String(now.getFullYear()).slice(-2);
-      const { data, error } = await supabase.rpc("increment_enquiry_counter");
-      if (error) throw error;
-      return `PPM-${month}${year}-${data}`;
-    };
-
     try {
-      const id = await generateEnquiryId();
+      const { getNextEnquiryId } = await import("../firebase");
+      const id = await getNextEnquiryId();
       setEnquiryId(id);
 
       await emailjs.send(
